@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Highway Racer",
+  "description": "An immersive, high-speed 2D pseudo-3D perspective highway racing game with responsive controls, tire smoke effects, Web Audio sound synthesizer, dynamic HUD, and adjustable lap runs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
